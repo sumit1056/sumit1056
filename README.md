@@ -31,7 +31,7 @@ My professional experience includes B2B ecommerce, catalog automation, custom pu
 
 ### Connect with Me
 
-- [LinkedIn](https://www.linkedin.com/in/sumit-morya/)
-- [Email](mailto:moryasumit1056@gmail.com)
+- **LinkedIn:** [Sumit Morya](https://www.linkedin.com/in/sumit-morya/)
+- **Email:** moryasumit1056@gmail.com
 
 Currently open to fully remote Shopify development opportunities.
