@@ -1,31 +1,37 @@
-### Hi there, I'm Sumit! 👋
 
-I'm a Shopify Developer building custom embedded apps, storefront integrations, and backend automations that solve real business problems — not just tickets.
+## Hi, I'm Sumit Morya 👋
 
-#### 🔭 I'm currently working on:
-- Building custom Shopify apps using Remix, React, and the Shopify Admin GraphQL API
-- Automating B2B wholesale workflows, subscription management, and third-party API integrations for Shopify merchants
+I'm a Shopify Developer with 2+ years of experience, including an internship, specializing in custom Shopify themes, merchant-specific applications, and third-party API integrations.
 
-#### 🌱 I'm currently learning:
-- Deepening my understanding of Shopify app architecture — OAuth flows, webhook security (HMAC verification), and rate-limit-aware API design
-- Sharpening my JavaScript/React/Node fundamentals alongside the frameworks I use day to day
+My professional experience includes B2B ecommerce, catalog automation, custom purchasing workflows, and webhook-driven integrations.
 
-#### 💻 Tech I work with:
-`Shopify (Liquid, Admin API, Webhooks)` · `PHP` · `Laravel` · `JavaScript` · `Node.js` · `Remix / React` · `MySQL` · `Prisma`
+### Technical Skills
 
-#### 🚀 A few things I've built:
-- **SubscriptionBox Pro** — a Shopify embedded app automating subscription lifecycle management with real-time webhook-driven analytics
-- **Beds24 × Connecteam Integration** — a dual-webhook pipeline automating shift scheduling for a multi-property rental cleaning business
-- **B2B Wholesale Platform** — a custom Shopify app with tiered pricing and automated partner onboarding
+- **Shopify:** Liquid, Online Store 2.0, Shopify Admin API, Shopify CLI, Ajax Cart API
+- **Development:** JavaScript, HTML, CSS, PHP, Remix, Node.js
+- **Database:** MySQL, Prisma ORM
+- **Integrations:** REST APIs, Webhooks, Cloudflare Workers
+- **Working familiarity:** React, TypeScript, GraphQL, Git & GitHub
 
-#### 💬 Ask me about:
-- Shopify app development, custom integrations, or webhook architecture
-- Collaborative project ideas — always open to building something new
+### Selected Professional Projects
 
-#### 📫 How to reach me:
-Email me at moryasumit1056@gmail.com — always happy to talk shop or explore collaboration opportunities.
+- **B2B Marketplace Automation** — Automated product catalog validation, pricing rules, and listing expiry using Shopify APIs and scheduled Cloudflare Workers.
+- **Shopify Wholesale Application** — Implemented customer approvals, wholesale pricing, bulk ordering, and PDF order documents.
+- **Beds24 × Connecteam Integration** — Developed API and webhook-driven workflows for booking and staff shift scheduling.
 
-#### ⚡ Fun fact:
-Still shipping, still learning — just like the apps I build. 🚀
+### Independent Projects
 
-Let's connect and build something great together!
+- **DRIFT LABS** — An interactive Shopify theme prototype featuring dynamic collection navigation, responsive product quick views, and Ajax Cart interactions using Liquid, JavaScript, and GSAP.
+
+### Learning Focus
+
+- JavaScript, React, and Node.js fundamentals
+- Shopify app architecture and GraphQL
+- API security, Git workflows, and application testing
+
+### Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/sumit-morya/)
+- [Email](mailto:moryasumit1056@gmail.com)
+
+Currently open to fully remote Shopify development opportunities.
